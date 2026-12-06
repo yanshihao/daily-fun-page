@@ -1,0 +1,207 @@
+{
+  "date": "2026-12-06",
+  "updated_at": "2026-12-06T15:47:21.482176+08:00",
+  "version_id": "2026-12-06-15-47-21",
+  "locale": "zh-CN",
+  "items": [
+    {
+      "emoji": "📺",
+      "source": "B站热门",
+      "title": "《G T A : 上 海》",
+      "summary": "册那队长 · 播放 2141226 · 建议零售价：310元",
+      "url": "https://www.bilibili.com/video/av117733492524703"
+    },
+    {
+      "emoji": "📺",
+      "source": "B站热门",
+      "title": "我去了趟琉球，怎么到处都是汉字啊？？",
+      "summary": "有山先生 · 播放 1057150 · 琉球篇剪完了。汉字文化圈本算小众，琉球就更冷门了，我对这期视频数据不抱很大希望。但一年半前既然夸下海口要做这个完全没有自媒体涉猎的系列——于是再困难(哪怕几乎接不到商单），也竭尽所能把视频拍好。回顾这段漫长的旅途，从越南到韩国，从日本到琉球，我足矣讲对得起观众，亦无愧于良心。诸君可以奖励我两个不要钱的硬币吗？ 今年好累啊，真是做了好多内容呀！鉴赏了《种树郭橐驼传》《病梅馆记》…",
+      "url": "https://www.bilibili.com/video/av117732452474528"
+    },
+    {
+      "emoji": "📺",
+      "source": "B站热门",
+      "title": "【抢先版】别人政客忙着捞选票， 我刷民生顺便狂赚美金!!!",
+      "summary": "星祈动漫 · 播放 1472454 · B站当前热门视频。",
+      "url": "https://www.bilibili.com/video/av117727922488269"
+    },
+    {
+      "emoji": "📺",
+      "source": "B站热门",
+      "title": "【独家】牧神记 第112集 陷阱",
+      "summary": "哔哩哔哩国创 · 播放 1111895 · 银盔舆图寻无忧，陷阱深藏路渺茫",
+      "url": "https://www.bilibili.com/video/av117731831578978"
+    },
+    {
+      "emoji": "📺",
+      "source": "B站热门",
+      "title": "#手工制作绘本 我的第四本《狼笑了》 #改编 #寓言故事 #原创绘画 #生命是什么",
+      "summary": "XS王棕棕 · 播放 1344170 · -",
+      "url": "https://www.bilibili.com/video/av117728090588203"
+    },
+    {
+      "emoji": "📜",
+      "source": "中文维基",
+      "title": "历史上的今天：12月6日",
+      "summary": "12月6日是公历一年中的第340天（闰年第341天），离全年结束还有25天。",
+      "url": "https://zh.wikipedia.org/wiki/12%E6%9C%886%E6%97%A5"
+    },
+    {
+      "emoji": "🧪",
+      "source": "Solidot",
+      "title": "比特币币值跌至 4.1 万美元左右",
+      "summary": "中文科技社区 Solidot 的新鲜话题：因最近几天与椭圆曲线加密标准相关的传言，基于椭圆曲线等加密技术的加密货币比特币的币值出现了巨幅震荡。虽然没有发生加密货币资产被盗或交易所出现问题，比特币币值跌至了 4.1 万美元左右，24 小时内有 36.2 亿美元的头寸被清算。投资者将世界分为两类：一类只需要简单安装更新；另一类则必须先说服数百万陌生人达成共识。比特币属于后者。对银行而言，加密技术只是多重保护措施中的一层…",
+      "url": "https://www.solidot.org/story?sid=86088"
+    },
+    {
+      "emoji": "💬",
+      "source": "V2EX 最热",
+      "title": "[问与答] 有没有大佬知道 gemini 怎么想的，pro 价格是 plus 的四倍，额度只有两倍。。。",
+      "summary": "V2EX 社区正在讨论：",
+      "url": "https://www.v2ex.com/t/1262525#reply1"
+    },
+    {
+      "emoji": "📱",
+      "source": "少数派",
+      "title": "具透 Plus：向后量子密码学的提前迁移；Android 生态推进侧载应用身份验证",
+      "summary": "来自少数派的效率、数字生活与应用观察： [......] 查看全文 本文为会员文章，出自 《单篇文章》 ，订阅后可阅读全文。",
+      "url": "https://sspai.com/prime/story/inside-release-notes-261205"
+    },
+    {
+      "emoji": "🧰",
+      "source": "中文开源",
+      "title": "sou350121/VLA-Handbook",
+      "summary": "⭐ 812 · 本项目旨在为致力于进入VLA(Vision-Language-Action)领域的算法工程师提供一份全中文、实战导向的学习/面试手册。 不同于通用的 CV/NLP 面试指南，本项目聚焦于 Robotics 特有的挑战",
+      "url": "https://github.com/sou350121/VLA-Handbook"
+    },
+    {
+      "emoji": "✨",
+      "source": "今日灵感",
+      "title": "今天的小发现",
+      "summary": "如果不知道看什么，就从一个好问题开始。",
+      "url": "#"
+    }
+  ],
+  "archive": [
+    {
+      "date": "2026-12-05",
+      "path": "data/versions/2026-12-05-16-00-44.json"
+    },
+    {
+      "date": "2026-12-04",
+      "path": "data/versions/2026-12-04-09-12-26.json"
+    },
+    {
+      "date": "2026-12-03",
+      "path": "data/versions/2026-12-03-05-41-46.json"
+    },
+    {
+      "date": "2026-12-02",
+      "path": "data/versions/2026-12-02-00-15-13.json"
+    },
+    {
+      "date": "2026-11-30",
+      "path": "data/versions/2026-11-30-16-40-29.json"
+    },
+    {
+      "date": "2026-11-29",
+      "path": "data/versions/2026-11-29-15-40-34.json"
+    },
+    {
+      "date": "2026-11-28",
+      "path": "data/versions/2026-11-28-16-01-10.json"
+    },
+    {
+      "date": "2026-11-27",
+      "path": "data/versions/2026-11-27-16-46-40.json"
+    },
+    {
+      "date": "2026-11-26",
+      "path": "data/versions/2026-11-26-16-34-33.json"
+    },
+    {
+      "date": "2026-11-25",
+      "path": "data/versions/2026-11-25-16-49-21.json"
+    },
+    {
+      "date": "2026-11-24",
+      "path": "data/versions/2026-11-24-18-03-44.json"
+    },
+    {
+      "date": "2026-11-23",
+      "path": "data/versions/2026-11-23-15-51-33.json"
+    },
+    {
+      "date": "2026-11-22",
+      "path": "data/versions/2026-11-22-15-03-21.json"
+    },
+    {
+      "date": "2026-11-21",
+      "path": "data/versions/2026-11-21-15-23-04.json"
+    },
+    {
+      "date": "2026-11-20",
+      "path": "data/versions/2026-11-20-15-28-14.json"
+    },
+    {
+      "date": "2026-11-19",
+      "path": "data/versions/2026-11-19-15-37-06.json"
+    },
+    {
+      "date": "2026-11-18",
+      "path": "data/versions/2026-11-18-15-40-59.json"
+    },
+    {
+      "date": "2026-11-17",
+      "path": "data/versions/2026-11-17-16-05-22.json"
+    },
+    {
+      "date": "2026-11-16",
+      "path": "data/versions/2026-11-16-14-45-06.json"
+    },
+    {
+      "date": "2026-11-15",
+      "path": "data/versions/2026-11-15-14-46-35.json"
+    },
+    {
+      "date": "2026-11-14",
+      "path": "data/versions/2026-11-14-14-41-07.json"
+    },
+    {
+      "date": "2026-11-13",
+      "path": "data/versions/2026-11-13-14-55-21.json"
+    },
+    {
+      "date": "2026-11-12",
+      "path": "data/versions/2026-11-12-15-23-04.json"
+    },
+    {
+      "date": "2026-11-11",
+      "path": "data/versions/2026-11-11-14-42-45.json"
+    },
+    {
+      "date": "2026-11-10",
+      "path": "data/versions/2026-11-10-15-28-22.json"
+    },
+    {
+      "date": "2026-11-09",
+      "path": "data/versions/2026-11-09-14-49-25.json"
+    },
+    {
+      "date": "2026-11-08",
+      "path": "data/versions/2026-11-08-14-16-18.json"
+    },
+    {
+      "date": "2026-11-07",
+      "path": "data/versions/2026-11-07-14-11-22.json"
+    },
+    {
+      "date": "2026-11-06",
+      "path": "data/versions/2026-11-06-14-58-22.json"
+    },
+    {
+      "date": "2026-11-05",
+      "path": "data/versions/2026-11-05-14-58-52.json"
+    }
+  ]
+}
