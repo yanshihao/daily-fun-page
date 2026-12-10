@@ -1,0 +1,200 @@
+{
+  "date": "2026-12-10",
+  "updated_at": "2026-12-10T22:34:35.153541+08:00",
+  "version_id": "2026-12-10-22-34-35",
+  "locale": "zh-CN",
+  "items": [
+    {
+      "emoji": "📺",
+      "source": "B站热门",
+      "title": "GTA7也许能跟无限大掰掰手腕！",
+      "summary": "游鸽不咕 · 播放 994080 · B站当前热门视频。",
+      "url": "https://www.bilibili.com/video/av117756175327207"
+    },
+    {
+      "emoji": "📺",
+      "source": "B站热门",
+      "title": "《原神》安娜丝塔夏角色PV——「一夜安眠」",
+      "summary": "原神 · 播放 2036528 · 极夜如未融冰，折射着遥远黎明的光。 为那些徘徊在苦寒与仇恨之中的生命，带来一夜安眠。 中文CV： 「丑角」皮耶罗——符冲 安娜丝塔夏·费奥多罗夫娜·雪奈茨娜娅——刘校妤 日文CV： 「丑角」皮耶罗——间宫康弘 安娜丝塔夏·费奥多罗夫娜·雪奈茨娜娅——户松遥 《原神》bilibili服下载地址： https://www.biligame.com/detail/?id=103496",
+      "url": "https://www.bilibili.com/video/av117755336465146"
+    },
+    {
+      "emoji": "📺",
+      "source": "B站热门",
+      "title": "操控文具做的飞机和战车？童年幻想成真！我做了一款以文具为主角的射击游戏！《桌面前线》",
+      "summary": "薯片咔嚓咔嚓POCT · 播放 1025053 · 如果你有更多想法，请积极在评论区讨论！！！",
+      "url": "https://www.bilibili.com/video/av117748508268694"
+    },
+    {
+      "emoji": "📺",
+      "source": "B站热门",
+      "title": "【纪录片】人生一串 第四季 06 相契相忘",
+      "summary": "哔哩哔哩纪录片 · 播放 744716 · 本集关心的不是搭档，是陪伴本身被烟火腌透后的样子。两个挨着炉火站久了的人，会慢慢长出同一套火候：哪里该猛，哪里该收，不必对视就晓得。所谓相契，是磨损出了默契；所谓相忘，是把争执也烤成了底味。",
+      "url": "https://www.bilibili.com/video/av117755017693531"
+    },
+    {
+      "emoji": "📺",
+      "source": "B站热门",
+      "title": "别急，我快听出点什么了🎤",
+      "summary": "枪弹轨迹 · 播放 489104 · 什么，还有第二关？",
+      "url": "https://www.bilibili.com/video/av117754178967686"
+    },
+    {
+      "emoji": "📜",
+      "source": "中文维基",
+      "title": "历史上的今天：12月10日",
+      "summary": "12月10日是公历一年中的第344天（闰年第345天），离全年结束还有21天。",
+      "url": "https://zh.wikipedia.org/wiki/12%E6%9C%8810%E6%97%A5"
+    },
+    {
+      "emoji": "🧪",
+      "source": "Solidot",
+      "title": "Anthropic CEO Dario Amodei 亲自批准从影子图书馆 BT 下载盗版电子书",
+      "summary": "中文科技社区 Solidot 的新鲜话题：Dario Amodei 在任职 OpenAI 以及联合创办 Anthropic 期间亲自批准了从影子图书馆如 LibGen 下载盗版电子书。根据最新解密法庭文件和诉状：Dario Amodei 在 OpenAI 任职期间直接访问了 LibGen，通过 BT 下载方式获取和使用了盗版内容，然后向储存了 LibGen 内容的 OpenAI GitHub 库递交了标记为 reg…",
+      "url": "https://www.solidot.org/story?sid=86134"
+    },
+    {
+      "emoji": "💬",
+      "source": "V2EX 最热",
+      "title": "[问与答] 现在比较靠谱的 Claude 支付方式有哪些呀？",
+      "summary": "V2EX 社区正在讨论： 我的情况是： 我有两个 Claude 号 一个是大号，在十一月被封了，在我的 mac 和 iPhone 上同时登陆 我自己是通过 VPS+家宽 IP 搭建的节点，对应 Claude 大号，因为纯净度比较高，从 23 年使用到上个月，没想到突然被封了 大号充值的方式是直接在 iOS APP 端里用我的美区 ID 购买的 小号的情况是十月底我用 gmail 邮箱在指纹浏览器里注册了一个全新的…",
+      "url": "https://www.v2ex.com/t/1263743#reply2"
+    },
+    {
+      "emoji": "📱",
+      "source": "少数派",
+      "title": "一日一技｜借 ESP8266 实现 NAS 远程开机",
+      "summary": "来自少数派的效率、数字生活与应用观察：用 Cloudflare Worker 当外网按钮和状态机，用一块 ESP8266 当信使发 Wake-on-LAN。 查看全文",
+      "url": "https://sspai.com/post/117393"
+    },
+    {
+      "emoji": "✨",
+      "source": "今日灵感",
+      "title": "今天的小发现",
+      "summary": "今天也给自己留一点闲逛的时间。",
+      "url": "#"
+    }
+  ],
+  "archive": [
+    {
+      "date": "2026-12-09",
+      "path": "data/versions/2026-12-09-19-40-01.json"
+    },
+    {
+      "date": "2026-12-08",
+      "path": "data/versions/2026-12-08-19-00-23.json"
+    },
+    {
+      "date": "2026-12-07",
+      "path": "data/versions/2026-12-07-16-32-17.json"
+    },
+    {
+      "date": "2026-12-06",
+      "path": "data/versions/2026-12-06-15-47-21.json"
+    },
+    {
+      "date": "2026-12-05",
+      "path": "data/versions/2026-12-05-16-00-44.json"
+    },
+    {
+      "date": "2026-12-04",
+      "path": "data/versions/2026-12-04-09-12-26.json"
+    },
+    {
+      "date": "2026-12-03",
+      "path": "data/versions/2026-12-03-05-41-46.json"
+    },
+    {
+      "date": "2026-12-02",
+      "path": "data/versions/2026-12-02-00-15-13.json"
+    },
+    {
+      "date": "2026-11-30",
+      "path": "data/versions/2026-11-30-16-40-29.json"
+    },
+    {
+      "date": "2026-11-29",
+      "path": "data/versions/2026-11-29-15-40-34.json"
+    },
+    {
+      "date": "2026-11-28",
+      "path": "data/versions/2026-11-28-16-01-10.json"
+    },
+    {
+      "date": "2026-11-27",
+      "path": "data/versions/2026-11-27-16-46-40.json"
+    },
+    {
+      "date": "2026-11-26",
+      "path": "data/versions/2026-11-26-16-34-33.json"
+    },
+    {
+      "date": "2026-11-25",
+      "path": "data/versions/2026-11-25-16-49-21.json"
+    },
+    {
+      "date": "2026-11-24",
+      "path": "data/versions/2026-11-24-18-03-44.json"
+    },
+    {
+      "date": "2026-11-23",
+      "path": "data/versions/2026-11-23-15-51-33.json"
+    },
+    {
+      "date": "2026-11-22",
+      "path": "data/versions/2026-11-22-15-03-21.json"
+    },
+    {
+      "date": "2026-11-21",
+      "path": "data/versions/2026-11-21-15-23-04.json"
+    },
+    {
+      "date": "2026-11-20",
+      "path": "data/versions/2026-11-20-15-28-14.json"
+    },
+    {
+      "date": "2026-11-19",
+      "path": "data/versions/2026-11-19-15-37-06.json"
+    },
+    {
+      "date": "2026-11-18",
+      "path": "data/versions/2026-11-18-15-40-59.json"
+    },
+    {
+      "date": "2026-11-17",
+      "path": "data/versions/2026-11-17-16-05-22.json"
+    },
+    {
+      "date": "2026-11-16",
+      "path": "data/versions/2026-11-16-14-45-06.json"
+    },
+    {
+      "date": "2026-11-15",
+      "path": "data/versions/2026-11-15-14-46-35.json"
+    },
+    {
+      "date": "2026-11-14",
+      "path": "data/versions/2026-11-14-14-41-07.json"
+    },
+    {
+      "date": "2026-11-13",
+      "path": "data/versions/2026-11-13-14-55-21.json"
+    },
+    {
+      "date": "2026-11-12",
+      "path": "data/versions/2026-11-12-15-23-04.json"
+    },
+    {
+      "date": "2026-11-11",
+      "path": "data/versions/2026-11-11-14-42-45.json"
+    },
+    {
+      "date": "2026-11-10",
+      "path": "data/versions/2026-11-10-15-28-22.json"
+    },
+    {
+      "date": "2026-11-09",
+      "path": "data/versions/2026-11-09-14-49-25.json"
+    }
+  ]
+}
