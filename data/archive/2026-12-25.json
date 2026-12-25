@@ -1,0 +1,200 @@
+{
+  "date": "2026-12-25",
+  "updated_at": "2026-12-25T14:24:36.049299+08:00",
+  "version_id": "2026-12-25-14-24-36",
+  "locale": "zh-CN",
+  "items": [
+    {
+      "emoji": "📺",
+      "source": "B站热门",
+      "title": "2027春晚小品《心病》- 烂梗篇",
+      "summary": "正橘级 · 播放 1258474 · 内容仅供娱乐，提前预祝新年快乐",
+      "url": "https://www.bilibili.com/video/av117839121875959"
+    },
+    {
+      "emoji": "📺",
+      "source": "B站热门",
+      "title": "沈腾·斯内普与魁地奇比赛",
+      "summary": "岩罗Crv · 播放 1897763 · B站当前热门视频。",
+      "url": "https://www.bilibili.com/video/av117840967373196"
+    },
+    {
+      "emoji": "📺",
+      "source": "B站热门",
+      "title": "宿傩！我从地狱回来了！咒术回战真结局漏出【年度动画巡礼】",
+      "summary": "特效小哥studio · 播放 1960571 · 这是新宿回战真结局，看来不用我出手了啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊",
+      "url": "https://www.bilibili.com/video/av117835045012902"
+    },
+    {
+      "emoji": "📺",
+      "source": "B站热门",
+      "title": "【纪录片】人生一串 第四季 08 扬名立万",
+      "summary": "哔哩哔哩纪录片 · 播放 1169513 · 有些烧烤店，名字就是传说；有些摊子，老板就是招牌。本集聚焦那些“自带地名”“拥有专属符号”的特色小店——可能是用老板姓氏命名，或用地方特产标记，或用一句口头禅成为暗号。它们不追求规模，却追求辨识度；不追逐流量，却自带口碑。在这些小店里，烧烤不仅是食物，更是一种文化身份的象征。",
+      "url": "https://www.bilibili.com/video/av117834357147854"
+    },
+    {
+      "emoji": "📺",
+      "source": "B站热门",
+      "title": "王者荣耀 x 林俊杰《江南》｜特别版MV首发",
+      "summary": "王者荣耀 · 播放 308774 · 「圈圈圆圆圈圈，天天年年天天」 今天，再听《江南》。熟悉的旋律里，多了几分温柔与明亮。像是故事终于翻到了最后一页，漫长的风雪过后，江南正值春天。 这一次，王者荣耀品牌代言人林俊杰为【王昭君-梦江南】特别创作并重新演绎这首经典之作。从大漠风沙到烟雨江南，在神女王昭君的指引下，林俊杰循着琴声走入江南画卷。 王者荣耀特别版《江南》MV正式上线。 邀你戴上耳机，听见二十二年后的《江南》。",
+      "url": "https://www.bilibili.com/video/av117841873340134"
+    },
+    {
+      "emoji": "📜",
+      "source": "中文维基",
+      "title": "历史上的今天：12月25日",
+      "summary": "12月25日是公曆一年中的第359天（閏年第360天），離全年結束還有6天。",
+      "url": "https://zh.wikipedia.org/wiki/12%E6%9C%8825%E6%97%A5"
+    },
+    {
+      "emoji": "🧪",
+      "source": "Solidot",
+      "title": "Anthropic 新模型拒绝回答数学问题",
+      "summary": "中文科技社区 Solidot 的新鲜话题：Anthropic 本周一发布了最新模型 Claude Opus 5.6 和 Sonnet 5.6，使用者立即注意到 Anthropic 设定了极为严格的安全护栏，Claude 拒绝回答大量生物学和数学方面的问题。数学家表示，采取安全措施是必要的，但Anthropic 远远超出了合理范围，导致新模型对他们的工作毫无用处。多伦多大学数学教授 Daniel Litt 表示，他向…",
+      "url": "https://www.solidot.org/story?sid=86251"
+    },
+    {
+      "emoji": "💬",
+      "source": "V2EX 最热",
+      "title": "[程序员] 你知道为什么华为无法给职场霸凌踩刹车吗？",
+      "summary": "V2EX 社区正在讨论： 因为刹车一踩就碎",
+      "url": "https://www.v2ex.com/t/1267540#reply29"
+    },
+    {
+      "emoji": "📱",
+      "source": "少数派",
+      "title": "怀旧手记 | WorkPad 与 Handspring：此 Palm 非彼 Palm",
+      "summary": "来自少数派的效率、数字生活与应用观察：这期我想和大家分享两台我最近入手的 Palm OS 设备：IBM WorkPad 30C 与 Handspring Visor Prism。 查看全文",
+      "url": "https://sspai.com/post/119962"
+    },
+    {
+      "emoji": "✨",
+      "source": "今日灵感",
+      "title": "今天的小发现",
+      "summary": "把每天的小发现存起来，生活会慢慢变厚。",
+      "url": "#"
+    }
+  ],
+  "archive": [
+    {
+      "date": "2026-12-24",
+      "path": "data/versions/2026-12-24-14-21-58.json"
+    },
+    {
+      "date": "2026-12-23",
+      "path": "data/versions/2026-12-23-14-14-08.json"
+    },
+    {
+      "date": "2026-12-22",
+      "path": "data/versions/2026-12-22-14-49-56.json"
+    },
+    {
+      "date": "2026-12-21",
+      "path": "data/versions/2026-12-21-13-53-10.json"
+    },
+    {
+      "date": "2026-12-20",
+      "path": "data/versions/2026-12-20-13-16-39.json"
+    },
+    {
+      "date": "2026-12-19",
+      "path": "data/versions/2026-12-19-13-26-25.json"
+    },
+    {
+      "date": "2026-12-18",
+      "path": "data/versions/2026-12-18-13-36-18.json"
+    },
+    {
+      "date": "2026-12-17",
+      "path": "data/versions/2026-12-17-14-05-39.json"
+    },
+    {
+      "date": "2026-12-16",
+      "path": "data/versions/2026-12-16-19-47-53.json"
+    },
+    {
+      "date": "2026-12-14",
+      "path": "data/versions/2026-12-14-22-28-08.json"
+    },
+    {
+      "date": "2026-12-13",
+      "path": "data/versions/2026-12-13-21-35-07.json"
+    },
+    {
+      "date": "2026-12-12",
+      "path": "data/versions/2026-12-12-22-54-31.json"
+    },
+    {
+      "date": "2026-12-11",
+      "path": "data/versions/2026-12-11-23-22-02.json"
+    },
+    {
+      "date": "2026-12-10",
+      "path": "data/versions/2026-12-10-22-34-35.json"
+    },
+    {
+      "date": "2026-12-09",
+      "path": "data/versions/2026-12-09-19-40-01.json"
+    },
+    {
+      "date": "2026-12-08",
+      "path": "data/versions/2026-12-08-19-00-23.json"
+    },
+    {
+      "date": "2026-12-07",
+      "path": "data/versions/2026-12-07-16-32-17.json"
+    },
+    {
+      "date": "2026-12-06",
+      "path": "data/versions/2026-12-06-15-47-21.json"
+    },
+    {
+      "date": "2026-12-05",
+      "path": "data/versions/2026-12-05-16-00-44.json"
+    },
+    {
+      "date": "2026-12-04",
+      "path": "data/versions/2026-12-04-09-12-26.json"
+    },
+    {
+      "date": "2026-12-03",
+      "path": "data/versions/2026-12-03-05-41-46.json"
+    },
+    {
+      "date": "2026-12-02",
+      "path": "data/versions/2026-12-02-00-15-13.json"
+    },
+    {
+      "date": "2026-11-30",
+      "path": "data/versions/2026-11-30-16-40-29.json"
+    },
+    {
+      "date": "2026-11-29",
+      "path": "data/versions/2026-11-29-15-40-34.json"
+    },
+    {
+      "date": "2026-11-28",
+      "path": "data/versions/2026-11-28-16-01-10.json"
+    },
+    {
+      "date": "2026-11-27",
+      "path": "data/versions/2026-11-27-16-46-40.json"
+    },
+    {
+      "date": "2026-11-26",
+      "path": "data/versions/2026-11-26-16-34-33.json"
+    },
+    {
+      "date": "2026-11-25",
+      "path": "data/versions/2026-11-25-16-49-21.json"
+    },
+    {
+      "date": "2026-11-24",
+      "path": "data/versions/2026-11-24-18-03-44.json"
+    },
+    {
+      "date": "2026-11-23",
+      "path": "data/versions/2026-11-23-15-51-33.json"
+    }
+  ]
+}
