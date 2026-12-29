@@ -1,0 +1,207 @@
+{
+  "date": "2026-12-29",
+  "updated_at": "2026-12-29T15:22:33.578549+08:00",
+  "version_id": "2026-12-29-15-22-33",
+  "locale": "zh-CN",
+  "items": [
+    {
+      "emoji": "📺",
+      "source": "B站热门",
+      "title": "《原神》安娜丝塔夏 动画MV -「雪落」",
+      "summary": "原神 · 播放 638662 · 本次特别EP《雪落 And the Snow Falls》，由HOYO-MiX音乐团队制作，由歌手polnalyubvi演唱。 —————————————————— 音乐出品：HOYO-MiX 作曲：李洋（HOYO-MiX） 演唱：polnalyubvi 动画制作：FLiiiP Design Где боль, где любовь? 何处是苦痛，何处是爱？ Увы, для бе…",
+      "url": "https://www.bilibili.com/video/av117863465752738"
+    },
+    {
+      "emoji": "📺",
+      "source": "B站热门",
+      "title": "Молчание",
+      "summary": "没劲做饭 · 播放 1165734 · B站当前热门视频。",
+      "url": "https://www.bilibili.com/video/av117862526093415"
+    },
+    {
+      "emoji": "📺",
+      "source": "B站热门",
+      "title": "假如耄耋每次哈气智力翻倍",
+      "summary": "百年基米_Official · 播放 827919 · 大狗叫变小下期更",
+      "url": "https://www.bilibili.com/video/av117863885050251"
+    },
+    {
+      "emoji": "📺",
+      "source": "B站热门",
+      "title": "利维坦：一场跨越十四年的深海重逢",
+      "summary": "-小大象- · 播放 1761015 · B站当前热门视频。",
+      "url": "https://www.bilibili.com/video/av117856670914268"
+    },
+    {
+      "emoji": "📺",
+      "source": "B站热门",
+      "title": "我把千问大小姐做到了MC里",
+      "summary": "老丹Daniel · 播放 1397842 · 模组制作：@老丹Daniel",
+      "url": "https://www.bilibili.com/video/av117863448839133"
+    },
+    {
+      "emoji": "📜",
+      "source": "中文维基",
+      "title": "历史上的今天：12月29日",
+      "summary": "12月29日是公历一年中的第363天（闰年第364天），离全年结束还有2天。",
+      "url": "https://zh.wikipedia.org/wiki/12%E6%9C%8829%E6%97%A5"
+    },
+    {
+      "emoji": "🧪",
+      "source": "Solidot",
+      "title": "Anthropic 声称将删除从用户机器上收集的“欺诈检测”信息",
+      "summary": "中文科技社区 Solidot 的新鲜话题：Anthropic 的客户端 Claude Desktop 被发现包含了一个加密模块 Umber Finch，会收集大量用户系统信息，包括地理位置与语言设置、设备唯一标识符、计算机硬件信息、网络及代理配置、用户活动记录、Windows 系统与安全状态、虚拟机及云服务器环境等。Anthropic 工程师 Addy Osmani 之后证实，该设备检测模块是为了识别账号农场等违反…",
+      "url": "https://www.solidot.org/story?sid=86281"
+    },
+    {
+      "emoji": "💬",
+      "source": "V2EX 最热",
+      "title": "[程序员] 大家用 AI 写代码的时候，是习惯一直用同一个对话，还是一个需求开一个新对话？",
+      "summary": "V2EX 社区正在讨论： 感觉一个对话聊久了，AI 就开始有点不太聪明了。我现在基本上是一个需求开一个新对话，但有时候又觉得重新交代一遍背景挺麻烦的。大家一般是什么时候会开新对话？",
+      "url": "https://www.v2ex.com/t/1268457#reply4"
+    },
+    {
+      "emoji": "📱",
+      "source": "少数派",
+      "title": "App+1｜LightLog：把信息和日志放进手机，给热爱胶片摄影的你",
+      "summary": "来自少数派的效率、数字生活与应用观察：我原本只是想重新搞清楚「摄影」到底是怎么一回事。结果折腾了一圈，居然还整了个 App。 查看全文",
+      "url": "https://sspai.com/post/120982"
+    },
+    {
+      "emoji": "🧰",
+      "source": "中文开源",
+      "title": "WenyuChiou/awesome-agentic-ai-zh",
+      "summary": "⭐ 9373 · A trilingual (繁中 / English / 简中) learning roadmap for agentic AI: from LLM basics to multi-agent systems, with 240+ curated resources and hands-on examples. 中文 AI agent 學習地圖。",
+      "url": "https://github.com/WenyuChiou/awesome-agentic-ai-zh"
+    },
+    {
+      "emoji": "✨",
+      "source": "今日灵感",
+      "title": "今天的小发现",
+      "summary": "把每天的小发现存起来，生活会慢慢变厚。",
+      "url": "#"
+    }
+  ],
+  "archive": [
+    {
+      "date": "2026-12-28",
+      "path": "data/versions/2026-12-28-14-55-29.json"
+    },
+    {
+      "date": "2026-12-27",
+      "path": "data/versions/2026-12-27-13-58-49.json"
+    },
+    {
+      "date": "2026-12-26",
+      "path": "data/versions/2026-12-26-14-11-27.json"
+    },
+    {
+      "date": "2026-12-25",
+      "path": "data/versions/2026-12-25-14-24-36.json"
+    },
+    {
+      "date": "2026-12-24",
+      "path": "data/versions/2026-12-24-14-21-58.json"
+    },
+    {
+      "date": "2026-12-23",
+      "path": "data/versions/2026-12-23-14-14-08.json"
+    },
+    {
+      "date": "2026-12-22",
+      "path": "data/versions/2026-12-22-14-49-56.json"
+    },
+    {
+      "date": "2026-12-21",
+      "path": "data/versions/2026-12-21-13-53-10.json"
+    },
+    {
+      "date": "2026-12-20",
+      "path": "data/versions/2026-12-20-13-16-39.json"
+    },
+    {
+      "date": "2026-12-19",
+      "path": "data/versions/2026-12-19-13-26-25.json"
+    },
+    {
+      "date": "2026-12-18",
+      "path": "data/versions/2026-12-18-13-36-18.json"
+    },
+    {
+      "date": "2026-12-17",
+      "path": "data/versions/2026-12-17-14-05-39.json"
+    },
+    {
+      "date": "2026-12-16",
+      "path": "data/versions/2026-12-16-19-47-53.json"
+    },
+    {
+      "date": "2026-12-14",
+      "path": "data/versions/2026-12-14-22-28-08.json"
+    },
+    {
+      "date": "2026-12-13",
+      "path": "data/versions/2026-12-13-21-35-07.json"
+    },
+    {
+      "date": "2026-12-12",
+      "path": "data/versions/2026-12-12-22-54-31.json"
+    },
+    {
+      "date": "2026-12-11",
+      "path": "data/versions/2026-12-11-23-22-02.json"
+    },
+    {
+      "date": "2026-12-10",
+      "path": "data/versions/2026-12-10-22-34-35.json"
+    },
+    {
+      "date": "2026-12-09",
+      "path": "data/versions/2026-12-09-19-40-01.json"
+    },
+    {
+      "date": "2026-12-08",
+      "path": "data/versions/2026-12-08-19-00-23.json"
+    },
+    {
+      "date": "2026-12-07",
+      "path": "data/versions/2026-12-07-16-32-17.json"
+    },
+    {
+      "date": "2026-12-06",
+      "path": "data/versions/2026-12-06-15-47-21.json"
+    },
+    {
+      "date": "2026-12-05",
+      "path": "data/versions/2026-12-05-16-00-44.json"
+    },
+    {
+      "date": "2026-12-04",
+      "path": "data/versions/2026-12-04-09-12-26.json"
+    },
+    {
+      "date": "2026-12-03",
+      "path": "data/versions/2026-12-03-05-41-46.json"
+    },
+    {
+      "date": "2026-12-02",
+      "path": "data/versions/2026-12-02-00-15-13.json"
+    },
+    {
+      "date": "2026-11-30",
+      "path": "data/versions/2026-11-30-16-40-29.json"
+    },
+    {
+      "date": "2026-11-29",
+      "path": "data/versions/2026-11-29-15-40-34.json"
+    },
+    {
+      "date": "2026-11-28",
+      "path": "data/versions/2026-11-28-16-01-10.json"
+    },
+    {
+      "date": "2026-11-27",
+      "path": "data/versions/2026-11-27-16-46-40.json"
+    }
+  ]
+}
