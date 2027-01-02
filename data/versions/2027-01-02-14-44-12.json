@@ -1,0 +1,207 @@
+{
+  "date": "2027-01-02",
+  "updated_at": "2027-01-02T14:44:12.741790+08:00",
+  "version_id": "2027-01-02-14-44-12",
+  "locale": "zh-CN",
+  "items": [
+    {
+      "emoji": "📺",
+      "source": "B站热门",
+      "title": "“姑娘你爸出轨了 为了你我没离婚”",
+      "summary": "我爱吃派大星 · 播放 1214654 · “姑娘你爸出轨了 为了你我没离婚”",
+      "url": "https://www.bilibili.com/video/av117882759420298"
+    },
+    {
+      "emoji": "📺",
+      "source": "B站热门",
+      "title": "《真正の信息位》",
+      "summary": "伤心欲茄222 · 播放 1785128 · 新年快乐～",
+      "url": "https://www.bilibili.com/video/av117882725862899"
+    },
+    {
+      "emoji": "📺",
+      "source": "B站热门",
+      "title": "普通人生活存档指南",
+      "summary": "波比-新派观察 · 播放 2214701 · -",
+      "url": "https://www.bilibili.com/video/av117881199134480"
+    },
+    {
+      "emoji": "📺",
+      "source": "B站热门",
+      "title": "【独家】《凡人修仙传之慕兰之战》第31集【总第207集】",
+      "summary": "哔哩哔哩国创 · 播放 2299171 · 每周六中午11:00，bilibili独家呈现",
+      "url": "https://www.bilibili.com/video/av117887423483330"
+    },
+    {
+      "emoji": "📺",
+      "source": "B站热门",
+      "title": "我有一个超能力，按住这本书，我的声音就会变成字",
+      "summary": "呆毛王喵喵 · 播放 1273371 · 本次视频完全由可灵4.5生成，这个模型非常强力啊！特别是搭配 lib TV 平台，我们可以很快地生成出一个非常满意的短片。基本上可以做到一站式，不需要思考 这次还出了新的活动，叫做“开番了！可灵原创动画大赛”，也是一个非常不错的机会啊。建议大家都去试试",
+      "url": "https://www.bilibili.com/video/av117884487470652"
+    },
+    {
+      "emoji": "📜",
+      "source": "中文维基",
+      "title": "历史上的今天：1月2日",
+      "summary": "1月2日是公历（平年）一年中的第2天，离全年的结束还有363天（闰年则是364天）。",
+      "url": "https://zh.wikipedia.org/wiki/1%E6%9C%882%E6%97%A5"
+    },
+    {
+      "emoji": "🧪",
+      "source": "Solidot",
+      "title": "2026 年可能是程序员停止手写代码的第一年",
+      "summary": "中文科技社区 Solidot 的新鲜话题：InfoWorld 本周刊登了一篇评论，将 2026 年形容是程序员停止手写代码的第一年，是《敏捷宣言（Agile Manifesto）》发布以来软件开发史上最具深远意义的一年。2026 年 1 月，前沿大模型在编程方面已相当出色，程序员只需要下达指令和监控输出结果。二月初，随着 Claude Opus 4.6 和 GPT-5.3-Codex 的发布，开发者只需要输入需求规…",
+      "url": "https://www.solidot.org/story?sid=86317"
+    },
+    {
+      "emoji": "💬",
+      "source": "V2EX 最热",
+      "title": "[Claude] 想做跑付生意的人别相信 “国内大厂蒸馏”",
+      "summary": "V2EX 社区正在讨论： 首先请对方定义什么是大厂，见过太多打着“国内大厂蒸馏”名义收号的骗子的人连国内模型厂的名字都报不全，只听过 deepseek 没听过 minimax 的比比皆是。 真大厂难道搞不定在海外找几十号人注冊账号？真大厂需要偷偷摸摸找民间不知名人士牽头？真大厂会不懂风控一天报废几百个号？你是黄乐吗就帮大厂打工？n 道贩子只是看你好骗想拿你的号接他们的号台而已。",
+      "url": "https://www.v2ex.com/t/1269386#reply6"
+    },
+    {
+      "emoji": "📱",
+      "source": "少数派",
+      "title": "App+1 | 光韵：让 Mac 的多屏亮度更好调节",
+      "summary": "来自少数派的效率、数字生活与应用观察：怎么让两块不同的屏幕在日常调节时，观感始终同步？ 查看全文",
+      "url": "https://sspai.com/post/121503"
+    },
+    {
+      "emoji": "🧰",
+      "source": "中文开源",
+      "title": "lean-cn-law/lean-cn-law",
+      "summary": "⭐ 352 · China's first open-source Lean 4 formalization & machine-checked legislative verification of PRC statutory law | 中国首个面向成文法体系的开源 Lean 4 形式化与机器验证项目",
+      "url": "https://github.com/lean-cn-law/lean-cn-law"
+    },
+    {
+      "emoji": "✨",
+      "source": "今日灵感",
+      "title": "今天的小发现",
+      "summary": "所谓有趣，就是在普通日子里多看见一层东西。",
+      "url": "#"
+    }
+  ],
+  "archive": [
+    {
+      "date": "2027-01-01",
+      "path": "data/versions/2027-01-01-15-13-07.json"
+    },
+    {
+      "date": "2026-12-31",
+      "path": "data/versions/2026-12-31-14-47-53.json"
+    },
+    {
+      "date": "2026-12-30",
+      "path": "data/versions/2026-12-30-14-48-16.json"
+    },
+    {
+      "date": "2026-12-29",
+      "path": "data/versions/2026-12-29-15-22-33.json"
+    },
+    {
+      "date": "2026-12-28",
+      "path": "data/versions/2026-12-28-14-55-29.json"
+    },
+    {
+      "date": "2026-12-27",
+      "path": "data/versions/2026-12-27-13-58-49.json"
+    },
+    {
+      "date": "2026-12-26",
+      "path": "data/versions/2026-12-26-14-11-27.json"
+    },
+    {
+      "date": "2026-12-25",
+      "path": "data/versions/2026-12-25-14-24-36.json"
+    },
+    {
+      "date": "2026-12-24",
+      "path": "data/versions/2026-12-24-14-21-58.json"
+    },
+    {
+      "date": "2026-12-23",
+      "path": "data/versions/2026-12-23-14-14-08.json"
+    },
+    {
+      "date": "2026-12-22",
+      "path": "data/versions/2026-12-22-14-49-56.json"
+    },
+    {
+      "date": "2026-12-21",
+      "path": "data/versions/2026-12-21-13-53-10.json"
+    },
+    {
+      "date": "2026-12-20",
+      "path": "data/versions/2026-12-20-13-16-39.json"
+    },
+    {
+      "date": "2026-12-19",
+      "path": "data/versions/2026-12-19-13-26-25.json"
+    },
+    {
+      "date": "2026-12-18",
+      "path": "data/versions/2026-12-18-13-36-18.json"
+    },
+    {
+      "date": "2026-12-17",
+      "path": "data/versions/2026-12-17-14-05-39.json"
+    },
+    {
+      "date": "2026-12-16",
+      "path": "data/versions/2026-12-16-19-47-53.json"
+    },
+    {
+      "date": "2026-12-14",
+      "path": "data/versions/2026-12-14-22-28-08.json"
+    },
+    {
+      "date": "2026-12-13",
+      "path": "data/versions/2026-12-13-21-35-07.json"
+    },
+    {
+      "date": "2026-12-12",
+      "path": "data/versions/2026-12-12-22-54-31.json"
+    },
+    {
+      "date": "2026-12-11",
+      "path": "data/versions/2026-12-11-23-22-02.json"
+    },
+    {
+      "date": "2026-12-10",
+      "path": "data/versions/2026-12-10-22-34-35.json"
+    },
+    {
+      "date": "2026-12-09",
+      "path": "data/versions/2026-12-09-19-40-01.json"
+    },
+    {
+      "date": "2026-12-08",
+      "path": "data/versions/2026-12-08-19-00-23.json"
+    },
+    {
+      "date": "2026-12-07",
+      "path": "data/versions/2026-12-07-16-32-17.json"
+    },
+    {
+      "date": "2026-12-06",
+      "path": "data/versions/2026-12-06-15-47-21.json"
+    },
+    {
+      "date": "2026-12-05",
+      "path": "data/versions/2026-12-05-16-00-44.json"
+    },
+    {
+      "date": "2026-12-04",
+      "path": "data/versions/2026-12-04-09-12-26.json"
+    },
+    {
+      "date": "2026-12-03",
+      "path": "data/versions/2026-12-03-05-41-46.json"
+    },
+    {
+      "date": "2026-12-02",
+      "path": "data/versions/2026-12-02-00-15-13.json"
+    }
+  ]
+}

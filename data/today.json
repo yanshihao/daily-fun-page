@@ -1,88 +1,92 @@
 {
-  "date": "2027-01-01",
-  "updated_at": "2027-01-01T15:13:07.001737+08:00",
-  "version_id": "2027-01-01-15-13-07",
+  "date": "2027-01-02",
+  "updated_at": "2027-01-02T14:44:12.741790+08:00",
+  "version_id": "2027-01-02-14-44-12",
   "locale": "zh-CN",
   "items": [
     {
       "emoji": "📺",
       "source": "B站热门",
-      "title": "震撼首发！世界上第一个三角形涟漪！！",
-      "summary": "毕的二阶导 · 播放 2036179 · 三角形的石头丢进水里，水波纹是什么形状的？本视频最难的一步，是找到一颗三角形的石头......",
-      "url": "https://www.bilibili.com/video/av117879940845913"
+      "title": "“姑娘你爸出轨了 为了你我没离婚”",
+      "summary": "我爱吃派大星 · 播放 1214654 · “姑娘你爸出轨了 为了你我没离婚”",
+      "url": "https://www.bilibili.com/video/av117882759420298"
     },
     {
       "emoji": "📺",
       "source": "B站热门",
-      "title": "【完整版】2027年天安门广场第一场升国旗仪式",
-      "summary": "央视新闻 · 播放 1067592 · B站当前热门视频。",
-      "url": "https://www.bilibili.com/video/av117883547948942"
+      "title": "《真正の信息位》",
+      "summary": "伤心欲茄222 · 播放 1785128 · 新年快乐～",
+      "url": "https://www.bilibili.com/video/av117882725862899"
     },
     {
       "emoji": "📺",
       "source": "B站热门",
-      "title": "“出生那年，我80岁”——《如果人生反着过》",
-      "summary": "纽毕斯 · 播放 2336026 · 感谢点赞、投币、收藏、关注！ —————————————— 填词/音频/后期：纽毕斯 —————————————— 这次视频是用 @HappyWanAI 的 Happywan 生成的，性价比确实很高，体验很不错。 生成音乐用的是 @HappyShrimp 的快乐虾米，人声很清晰，做起来相当方便。",
-      "url": "https://www.bilibili.com/video/av117874035263293"
+      "title": "普通人生活存档指南",
+      "summary": "波比-新派观察 · 播放 2214701 · -",
+      "url": "https://www.bilibili.com/video/av117881199134480"
     },
     {
       "emoji": "📺",
       "source": "B站热门",
-      "title": "第一篇章：日落 精彩全程回顾【2026最美的夜 bilibili跨年晚会】",
-      "summary": "哔哩哔哩晚会 · 播放 3950790 · 2026最美的夜 bilibili跨年晚会",
-      "url": "https://www.bilibili.com/video/av117822613160270"
+      "title": "【独家】《凡人修仙传之慕兰之战》第31集【总第207集】",
+      "summary": "哔哩哔哩国创 · 播放 2299171 · 每周六中午11:00，bilibili独家呈现",
+      "url": "https://www.bilibili.com/video/av117887423483330"
     },
     {
       "emoji": "📺",
       "source": "B站热门",
-      "title": "异世界食鉴【海獭篇】",
-      "summary": "呆毛王喵喵 · 播放 511962 · 新的系列第一期！！赫赫！可爱的海獭娘~ 本次视频完全由可灵4.5生成，这个模型非常强力啊！特别是搭配 lib TV 平台，我们可以很快地生成出一个非常满意的短片。基本上可以做到一站式，不需要思考 这次还出了新的活动，叫做“开番了！可灵原创动画大赛”，也是一个非常不错的机会啊。建议大家都去试试",
-      "url": "https://www.bilibili.com/video/av117879018162143"
+      "title": "我有一个超能力，按住这本书，我的声音就会变成字",
+      "summary": "呆毛王喵喵 · 播放 1273371 · 本次视频完全由可灵4.5生成，这个模型非常强力啊！特别是搭配 lib TV 平台，我们可以很快地生成出一个非常满意的短片。基本上可以做到一站式，不需要思考 这次还出了新的活动，叫做“开番了！可灵原创动画大赛”，也是一个非常不错的机会啊。建议大家都去试试",
+      "url": "https://www.bilibili.com/video/av117884487470652"
     },
     {
       "emoji": "📜",
       "source": "中文维基",
-      "title": "历史上的今天：1月1日",
-      "summary": "1月1日是公历（平年）一年中的第1天，离全年的结束还有364天（闰年则是365天）。因为這天是一年的開始故稱之為「元旦」。",
-      "url": "https://zh.wikipedia.org/wiki/1%E6%9C%881%E6%97%A5"
+      "title": "历史上的今天：1月2日",
+      "summary": "1月2日是公历（平年）一年中的第2天，离全年的结束还有363天（闰年则是364天）。",
+      "url": "https://zh.wikipedia.org/wiki/1%E6%9C%882%E6%97%A5"
     },
     {
       "emoji": "🧪",
       "source": "Solidot",
-      "title": "4chan 全站限制色情内容",
-      "summary": "中文科技社区 Solidot 的新鲜话题：美国匿名图像讨论版 4chan 修改了其 Global Rule 5 规则，全站限制色情内容。新规则禁止用户在任何板块发布以下图片或视频：其中包含可识别身份的真人，且该人物处于裸体状态或正在进行性行为，且内容具有露骨的色情性质。这项规则同样适用于通过计算机生成的、能识别出具体人物身份的内容（如 Deepfake）。很多人认为这代表着一个时代的结束。",
-      "url": "https://www.solidot.org/story?sid=86312"
+      "title": "2026 年可能是程序员停止手写代码的第一年",
+      "summary": "中文科技社区 Solidot 的新鲜话题：InfoWorld 本周刊登了一篇评论，将 2026 年形容是程序员停止手写代码的第一年，是《敏捷宣言（Agile Manifesto）》发布以来软件开发史上最具深远意义的一年。2026 年 1 月，前沿大模型在编程方面已相当出色，程序员只需要下达指令和监控输出结果。二月初，随着 Claude Opus 4.6 和 GPT-5.3-Codex 的发布，开发者只需要输入需求规…",
+      "url": "https://www.solidot.org/story?sid=86317"
     },
     {
       "emoji": "💬",
       "source": "V2EX 最热",
-      "title": "[程序员] Grok 5 开启测试",
-      "summary": "V2EX 社区正在讨论： 看官方的评分，基本可以说全面超越 Opus5.6 和 GPT-6.3 Astra，见官方说明： https://spacexsi.com/news/grok-5 看起来是要站起来了",
-      "url": "https://www.v2ex.com/t/1269213#reply10"
+      "title": "[Claude] 想做跑付生意的人别相信 “国内大厂蒸馏”",
+      "summary": "V2EX 社区正在讨论： 首先请对方定义什么是大厂，见过太多打着“国内大厂蒸馏”名义收号的骗子的人连国内模型厂的名字都报不全，只听过 deepseek 没听过 minimax 的比比皆是。 真大厂难道搞不定在海外找几十号人注冊账号？真大厂需要偷偷摸摸找民间不知名人士牽头？真大厂会不懂风控一天报废几百个号？你是黄乐吗就帮大厂打工？n 道贩子只是看你好骗想拿你的号接他们的号台而已。",
+      "url": "https://www.v2ex.com/t/1269386#reply6"
     },
     {
       "emoji": "📱",
       "source": "少数派",
-      "title": "新玩意 258｜少数派的编辑们最近买了啥？",
-      "summary": "来自少数派的效率、数字生活与应用观察：编注：很多读者都会好奇少数派的编辑们到底平时都「买了啥」。我们希望通过「编辑部的新玩意」介绍编辑部成员们最近在用的新奇产品，让他们自己来谈谈这些新玩意的使用体验究竟如何。内容声明：《新玩意》栏目如含有 ... 查看全文",
-      "url": "https://sspai.com/post/122084"
+      "title": "App+1 | 光韵：让 Mac 的多屏亮度更好调节",
+      "summary": "来自少数派的效率、数字生活与应用观察：怎么让两块不同的屏幕在日常调节时，观感始终同步？ 查看全文",
+      "url": "https://sspai.com/post/121503"
     },
     {
       "emoji": "🧰",
       "source": "中文开源",
-      "title": "Cyletix/CyIME",
-      "summary": "⭐ 3883 · CyIME 输入法：Android 中文输入法（Rime），26 键/九键/双拼/五笔/手写/离线语音/字幕模式。致力于做出世界上最好的输入法 | Chinese keyboard for Android",
-      "url": "https://github.com/Cyletix/CyIME"
+      "title": "lean-cn-law/lean-cn-law",
+      "summary": "⭐ 352 · China's first open-source Lean 4 formalization & machine-checked legislative verification of PRC statutory law | 中国首个面向成文法体系的开源 Lean 4 形式化与机器验证项目",
+      "url": "https://github.com/lean-cn-law/lean-cn-law"
     },
     {
       "emoji": "✨",
       "source": "今日灵感",
       "title": "今天的小发现",
-      "summary": "如果不知道看什么，就从一个好问题开始。",
+      "summary": "所谓有趣，就是在普通日子里多看见一层东西。",
       "url": "#"
     }
   ],
   "archive": [
+    {
+      "date": "2027-01-01",
+      "path": "data/versions/2027-01-01-15-13-07.json"
+    },
     {
       "date": "2026-12-31",
       "path": "data/versions/2026-12-31-14-47-53.json"
@@ -198,10 +202,6 @@
     {
       "date": "2026-12-02",
       "path": "data/versions/2026-12-02-00-15-13.json"
-    },
-    {
-      "date": "2026-11-30",
-      "path": "data/versions/2026-11-30-16-40-29.json"
     }
   ]
 }
